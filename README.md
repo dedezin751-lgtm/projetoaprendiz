@@ -1,3 +1,32 @@
+# Projeto Aprendiz · PHP
+
+**Gestão de aprendizes, empresas, instituições de ensino e registros de presença.**
+
+Implementação em PHP procedural, com interface baseada em AdminLTE e Bootstrap.
+
+> **Conheça também a versão em Laravel:** [projetoAprendiz-Laravel](https://github.com/amancio-dev/projetoAprendiz-Laravel). Os dois repositórios permitem acompanhar a evolução da implementação.
+
+## Organização
+
+| Área | Arquivos de referência |
+| --- | --- |
+| Aprendizes | `aprendiz.php`, `gerenciar_aprendiz.php`, `cad_aprendiz.php` |
+| Empresas | `gerenciar_empresa.php`, `cad_empresa.php` |
+| Instituições | `gerenciar_instituicao_educacao.php` |
+| Presença | `cad_ponto_aprendiz.php`, `aprovar_ponto.php` |
+| Interface | `dist/`, `plugins/`, `pages/` |
+
+## Contexto
+
+Este repositório documenta a implementação em PHP. Para explorar a aplicação com a estrutura Laravel, comece pelo [README da outra versão](https://github.com/amancio-dev/projetoAprendiz-Laravel#readme).
+
+## Créditos da interface
+
+O template visual é o [AdminLTE](https://adminlte.io), baseado em Bootstrap. A licença e os créditos originais foram preservados.
+
+<details>
+<summary>Documentação original do template AdminLTE</summary>
+
 # [AdminLTE - Bootstrap 4 Admin Dashboard](https://adminlte.io)
 
 [![npm version](https://img.shields.io/npm/v/admin-lte/latest.svg)](https://www.npmjs.com/package/admin-lte)
@@ -123,3 +152,5 @@ AdminLTE.io reserves the right to change the license of future releases.
 - [Pickaface](https://pickaface.net/)
 - [Unsplash](https://unsplash.com/)
 - [Uifaces](http://uifaces.com/)
+
+</details>
